@@ -3,7 +3,7 @@ lockfile = true
 
 [tools]
 java = "temurin-25.0.5.1+2.0.LTS"
-gradle = "9.9.3"
+gradle = "9.9.4"
 watchexec = "latest"
 
 [tasks.build]
