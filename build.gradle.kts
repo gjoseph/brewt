@@ -38,7 +38,7 @@ kotlin {
                 // implementation(kotlin("test"))
                 implementation("io.kotest:kotest-framework-engine:6.3.0")
                 implementation("io.kotest:kotest-assertions-core:6.3.0")
-                implementation("org.xmlunit:xmlunit-core:2.14.0")
+                implementation("org.xmlunit:xmlunit-core:2.14.1")
             }
         }
         // JVM runs Kotest specs via the JUnit Platform engine (JVM-only artifact).
